@@ -23,3 +23,48 @@
 {"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-13 15:33:44"}
 {"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-13 15:33:44"}
 {"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"localhost:27017":{"$clusterTime":null,"address":"localhost:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1279428476,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":null,"stale":false,"type":"Unknown"},"errorLabelSet":{},"level":"error","message":"connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"localhost:27017":{"$clusterTime":null,"address":"localhost:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1279428476,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":null,"stale":false,"type":"Unknown"},"service":"marketplace-api","stack":"MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017\n    at _handleConnectionErrors (C:\\Users\\ADMIN\\Documents\\marketplace-app\\backend\\node_modules\\mongoose\\lib\\connection.js:1169:11)\n    at NativeConnection.openUri (C:\\Users\\ADMIN\\Documents\\marketplace-app\\backend\\node_modules\\mongoose\\lib\\connection.js:1100:11)\n    at async connectDB (C:\\Users\\ADMIN\\Documents\\marketplace-app\\backend\\src\\config\\database.js:14:5)","timestamp":"2026-01-13 15:33:49"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-14 19:29:29"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-14 19:29:29"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-14 19:29:29"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-14 19:29:29"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-01.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-14 19:29:41"}
+{"level":"warn","message":"⚠️ MongoDB déconnecté","service":"marketplace-api","timestamp":"2026-01-14 19:32:00"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-14 19:36:30"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-14 19:36:30"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-14 19:36:30"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-14 19:36:30"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-02.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-14 19:36:33"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-14 19:40:55"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-14 19:40:55"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-14 19:40:55"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-14 19:40:55"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-14 19:42:31"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-14 19:42:31"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-14 19:42:31"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-14 19:42:31"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-00.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-14 19:42:33"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-15 01:02:53"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-15 01:02:53"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-15 01:02:53"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-15 01:02:53"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-02.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-15 01:02:56"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-15 01:26:11"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-15 01:26:11"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-15 01:26:11"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-15 01:26:11"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-15 01:29:25"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-15 01:29:25"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-15 01:29:25"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-15 01:29:25"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-00.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-15 01:29:27"}
+{"level":"warn","message":"⚠️ MongoDB déconnecté","service":"marketplace-api","timestamp":"2026-01-15 09:04:41"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-15 09:09:09"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-15 09:09:09"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-15 09:09:09"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-15 09:09:10"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-00.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-15 09:09:13"}
+{"level":"info","message":"⏰ Cron jobs activés","service":"marketplace-api","timestamp":"2026-01-15 09:25:15"}
+{"level":"info","message":"🚀 Serveur démarré sur le port 5000","service":"marketplace-api","timestamp":"2026-01-15 09:25:15"}
+{"level":"info","message":"📍 Environnement: development","service":"marketplace-api","timestamp":"2026-01-15 09:25:15"}
+{"level":"info","message":"🌐 URL: http://localhost:5000","service":"marketplace-api","timestamp":"2026-01-15 09:25:15"}
+{"level":"info","message":"✅ MongoDB connecté: ac-yvfm4rp-shard-00-02.5rbsd1r.mongodb.net","service":"marketplace-api","timestamp":"2026-01-15 09:25:19"}

@@ -3,6 +3,7 @@
     "name": "Marketplace",
     "slug": "marketplace-app",
     "version": "1.0.0",
+    "sdkVersion": "54.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -25,10 +26,7 @@
       },
       "package": "com.marketplace.app",
       "permissions": [
-        "CAMERA",
-        "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION",
-        "NOTIFICATIONS"
+        "CAMERA"
       ]
     },
     "web": {
